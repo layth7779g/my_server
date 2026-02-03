@@ -5,8 +5,8 @@ const app = express();
 const upload = multer({ dest: '/tmp/' });
 
 // --- CONFIGURATION ---
-const BOT_TOKEN = "YOUR_BOT_TOKEN";
-const CHAT_ID = "YOUR_CHAT_ID";
+const BOT_TOKEN = "7294727334:AAFborxF-eqIY_FCQFApIR5aMqTQYe6glfE";
+const CHAT_ID = "5797981463";
 // This is where you store the command for the victim
 let currentCommand = "WAIT"; 
 // ---------------------
